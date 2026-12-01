@@ -1,0 +1,10 @@
+name: urban-perception-study
+# For behavioural/gaze mixed models, also install R and run:
+# Rscript r/install_dependencies.R --install
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - -e .[neuro]
